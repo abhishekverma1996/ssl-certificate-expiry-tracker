@@ -1,0 +1,16 @@
+{
+  "targets": [
+    {
+      "name": "api-web",
+      "host": "api.example.com",
+      "port": 443,
+      "warn_days": 30,
+      "crit_days": 7
+    },
+    {
+      "name": "vpn-cert",
+      "pem_path": "/etc/vpn/server.pem"
+    }
+  ],
+  "reminder_days": [30, 15, 7]
+}
